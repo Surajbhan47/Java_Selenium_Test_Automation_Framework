@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Sauce Lab Test]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="automationTesting.TestComponents.Listners"/>
+  </listeners>
+  <test thread-count="5" name="E2E of product purchase in Application(failed)" verbose="0">
+    <classes>
+      <class name="automationTesting.test.ProductPurchaseTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="submitOrder" invocation-numbers="1"/>
+        </methods>
+      </class> <!-- automationTesting.test.ProductPurchaseTest -->
+    </classes>
+  </test> <!-- E2E of product purchase in Application(failed) -->
+</suite> <!-- Failed suite [Sauce Lab Test] -->

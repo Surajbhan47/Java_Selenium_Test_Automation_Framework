@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite parallel="tests" name="Sauce Lab Test">
+    <groups>
+        <run>
+            <include name="mainTest"/>
+        </run>
+    </groups>
+    <test name="E2E of product purchase in Application">
+        <classes>
+            <class name="automationTesting.test.ProductPurchaseTest"/>
+        </classes>
+    </test>
+
+    <test thread-count="2" name="Error Validation test case">
+        <classes>
+            <class name="automationTesting.test.ErrorValidation"/>
+        </classes>
+    </test>
+</suite>

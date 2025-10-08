@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Sauce Lab Test">
+    <listeners>
+        <listener class-name="automationTesting.TestComponents.Listners"/>
+    </listeners>
+    <test name="E2E of product purchase in Application">
+        <classes>
+            <class name="automationTesting.test.ProductPurchaseTest"/>
+        </classes>
+    </test>
+
+    <test thread-count="2" name="Error Validation test case">
+        <classes>
+            <class name="automationTesting.test.ErrorValidation"/>
+        </classes>
+    </test>
+</suite>

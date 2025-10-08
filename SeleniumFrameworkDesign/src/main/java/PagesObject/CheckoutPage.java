@@ -1,0 +1,38 @@
+package PagesObject;
+
+import PagesObject.AbstractComponents.AbstractComponents;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+import java.util.List;
+
+public class CheckoutPage extends AbstractComponents {
+
+    WebDriver driver;
+
+    public CheckoutPage(WebDriver driver)
+    {
+        super(driver);
+        this.driver = driver;
+        PageFactory.initElements(driver, this);
+
+    }
+
+    @FindBy(xpath = "//*[contains(text(), 'CHECKOUT')]")
+    WebElement check;
+
+    @FindBy(css = ".inventory_item_name")
+    List<WebElement> cartItems;
+
+    public boolean checkout()
+    {
+        return cartItems.stream().anyMatch(cartItem-> cartItem.getText().equals("Sauce Labs Bolt T-Shirt") );
+    }
+    public void clickCheckout()
+    {
+        check.click();
+    }
+
+}
